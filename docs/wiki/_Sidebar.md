@@ -1,0 +1,16 @@
+## Servant Wiki
+
+- [Home](Home.md)
+- [Installation](00-Installation.md)
+- [Getting Started](01-Getting-Started.md)
+- [Finding Servants](02-Finding-Servants.md)
+- [Easement Seals](03-Easement-Seals.md)
+- [Orders and Inventory](04-Orders-And-Inventory.md)
+- [Assistant](05-Assistant.md)
+- [Workers and Workbenches](06-Workers-And-Workbenches.md)
+- [Mining Deposits](07-Mining-Deposits.md)
+- [Compatibility](08-Compatibility.md)
+- [Commands and Admin](09-Commands-And-Admin.md)
+- [FAQ and Troubleshooting](10-FAQ-And-Troubleshooting.md)
+- [Balance and Progression](11-Balance-And-Progression.md)
+- [Crafting Recipes](12-Crafting-Recipes.md)

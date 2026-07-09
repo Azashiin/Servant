@@ -1,0 +1,27 @@
+Servant Proprietary License
+
+Copyright (c) 2026 Albui
+
+All rights reserved.
+
+This repository, the Servant mod source code, assets, documentation, generated
+binaries, and related materials are proprietary unless explicitly stated
+otherwise.
+
+Official compiled releases of the Servant mod may be downloaded and used for
+personal Minecraft gameplay and Minecraft server gameplay.
+
+No permission is granted to copy, modify, redistribute, reupload, sell,
+sublicense, republish, or create derivative works from this repository, its
+source code, its assets, its documentation, or its compiled binaries without
+prior written permission from Albui, except where required by the mandatory
+terms of the platform hosting the repository or release files.
+
+Compatibility references, the Gradle wrapper, Minecraft, NeoForge, and
+third-party dependencies remain under their respective licenses.
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM OR IN
+CONNECTION WITH THE MATERIALS OR THE USE OF THE MATERIALS.
