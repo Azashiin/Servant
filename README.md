@@ -15,13 +15,6 @@ Dedicated NeoForge 1.21.1 build of Servant.
   - Ultimate: 5 workers, 64 block radius.
 - Assistants can imitate selected player actions, manage tools, protect owner drops, and follow across dimensions.
 
-## Build
-
-```powershell
-.\gradlew.bat build --console=plain
-```
-
-The distributable jar is generated in `build/libs`.
 
 ## Optional Compat
 
